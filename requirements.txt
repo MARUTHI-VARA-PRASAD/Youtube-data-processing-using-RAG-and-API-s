@@ -1,0 +1,12 @@
+flask==3.1.0
+requests==2.32.3
+python-dotenv==1.0.1
+beautifulsoup4==4.12.3
+sentence-transformers
+faiss-cpu
+openai
+tiktoken
+numpy
+yt-dlp
+youtube-transcript-api
+

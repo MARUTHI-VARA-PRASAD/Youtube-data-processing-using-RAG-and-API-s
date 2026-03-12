@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ingest Video Data</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="orb orb-a" aria-hidden="true"></div>
+  <div class="orb orb-b" aria-hidden="true"></div>
+
+  <main class="app-shell single-shell">
+    <section class="intro-panel">
+      <p class="eyebrow">YouTube Ingestion</p>
+      <h1>Add Video To Shared Transcript DB</h1>
+      <p class="intro-copy">
+        Paste a YouTube video URL. The app will extract title, URL, description, chapters, and transcript,
+        then append to your shared <code>Video text data.txt</code>.
+      </p>
+
+      <form id="ingestForm" class="ingest-form">
+        <label for="videoUrl" class="ingest-label">YouTube URL</label>
+        <input
+          id="videoUrl"
+          type="url"
+          placeholder="https://www.youtube.com/watch?v=VIDEO_ID"
+          required
+        />
+
+        <label class="ingest-checkbox">
+          <input id="forceIngest" type="checkbox" />
+          <span>Force overwrite if video already exists</span>
+        </label>
+
+        <div class="chat-toolbar">
+          <button id="ingestBtn" class="toggle-btn" type="submit">Ingest Video</button>
+          <a class="question-btn" href="/">Back To Chat</a>
+        </div>
+      </form>
+
+      <pre id="ingestResult" class="ingest-result">Ready.</pre>
+    </section>
+  </main>
+
+  <script src="ingest.js"></script>
+</body>
+</html>

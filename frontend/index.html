@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Transcript Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="orb orb-a" aria-hidden="true"></div>
+  <div class="orb orb-b" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <section class="intro-panel">
+
+      <div class="chip-row">
+
+      </div>
+    </section>
+
+    <section class="chat-wrap">
+      <div class="chat-toolbar">
+        <a class="question-btn" href="/ingest">Ingest Video</a>
+        <a class="question-btn" href="/qar">Question</a>
+        <button id="toggleBtn" class="toggle-btn" type="button">Hide Chat</button>
+      </div>
+      <div id="chatShell" class="chat-shell">
+        <header class="chat-header">
+          <h2>Video Assistant</h2>
+          <p>Ask a question about any video transcript</p>
+        </header>
+
+        <div id="chatWindow" class="chat-window"></div>
+
+        <form id="chatForm" class="chat-input-row">
+          <input
+            id="messageInput"
+            type="text"
+            placeholder="Ask: What is the main goal of Protonas?"
+            autocomplete="off"
+          />
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
